@@ -14,3 +14,20 @@ authors:
 repository-code: "https://github.com/xiahongchi/Fire3D"
 url: "https://arxiv.org/pdf/2609.08848"
 license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute"
+  authors:
+    - family-names: Xia
+      given-names: Hongchi
+    - family-names: Cheng
+      given-names: Tianhang
+    - family-names: Ma
+      given-names: Wei-Chiu
+    - family-names: Wang
+      given-names: Shenlong
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  conference:
+    name: "ICLR 2027"
+  year: 2027
+  url: "https://arxiv.org/pdf/2609.08848"

@@ -8,6 +8,8 @@
 <sup>1</sup> University of Illinois Urbana-Champaign &nbsp;&nbsp;
 <sup>2</sup> Cornell University
 
+**ICLR 2027**
+
 [Paper](https://arxiv.org/pdf/2609.08848) |
 [GitHub](https://github.com/xiahongchi/Fire3D) |
 [Models](https://huggingface.co/hongchi/Fire3D) |
@@ -252,14 +254,14 @@ and the Hugging Face dataset card before redistribution or commercial use.
 
 ## Citation
 
-Please cite the [Fire3D paper](https://arxiv.org/pdf/2609.08848):
+Please cite the [Fire3D paper](https://arxiv.org/pdf/2609.08848) (ICLR 2027):
 
 ```bibtex
-@article{xia2026fire3d,
+@inproceedings{xia2027fire3d,
   title={{FIRE3D}: Feed-forward Interactive 3D Scene Reconstruction Within A Minute},
   author={Xia, Hongchi and Cheng, Tianhang and Ma, Wei-Chiu and Wang, Shenlong},
-  journal={arXiv preprint arXiv:2609.08848},
-  year={2026},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
   url={https://arxiv.org/pdf/2609.08848}
 }
 ```

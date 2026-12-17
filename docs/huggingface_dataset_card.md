@@ -122,11 +122,11 @@ subset.
 Please cite Fire3D and the source dataset corresponding to each subset used.
 
 ```bibtex
-@article{xia2026fire3d,
+@inproceedings{xia2027fire3d,
   title={{FIRE3D}: Feed-forward Interactive 3D Scene Reconstruction Within A Minute},
   author={Xia, Hongchi and Cheng, Tianhang and Ma, Wei-Chiu and Wang, Shenlong},
-  journal={arXiv preprint arXiv:2609.08848},
-  year={2026},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
   url={https://arxiv.org/pdf/2609.08848}
 }
 ```
